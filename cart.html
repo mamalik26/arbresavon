@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Votre panier — L'Arbre à Savon</title>
+  <meta name="description" content="Panier des savons artisanaux L'Arbre à Savon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" data-component="header">
+    <div class="logo-group">
+      <img src="assets/logo.png" alt="Logo L'Arbre à Savon" class="logo" />
+      <span class="brand-text">L'Arbre à Savon</span>
+    </div>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <ul id="nav-list">
+        <li><a href="index.html#hero">Accueil</a></li>
+        <li><a href="index.html#about">À propos</a></li>
+        <li><a href="index.html#catalogue">Catalogue</a></li>
+        <li><a href="index.html#philosophy">Philosophie</a></li>
+        <li><a href="index.html#boutique">Horaires & Contact</a></li>
+        <li><a href="index.html#order">Commander</a></li>
+        <li><a href="cart.html">Panier</a></li>
+      </ul>
+    </nav>
+    <button class="cart-button" data-cart-toggle aria-expanded="false" aria-controls="mini-cart-panel">
+      <span class="cart-icon" aria-hidden="true">🧺</span>
+      <span class="sr-only">Ouvrir le panier</span>
+      <span id="cart-badge" class="cart-badge"></span>
+    </button>
+  </header>
+
+  <div class="mini-cart" aria-hidden="true">
+    <div class="mini-cart-panel" id="mini-cart-panel">
+      <div class="mini-cart-head">
+        <h3>Votre panier</h3>
+        <button class="mini-cart-close" aria-label="Fermer le mini-panier">✕</button>
+      </div>
+      <div class="mini-items"></div>
+      <div class="mini-cart-footer">
+        <div>
+          <p>Sous-total</p>
+          <p class="mini-subtotal">0.00 €</p>
+        </div>
+        <div class="mini-actions">
+          <a class="btn outline" href="cart.html">Voir le panier</a>
+          <a class="btn primary" href="checkout.html">Passer au paiement</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="cart-page">
+    <h1>Votre panier</h1>
+    <p>Ajoutez, modifiez ou supprimez vos savons avant de passer au paiement.</p>
+    <div id="cart-lines"></div>
+    <div class="cart-summary">
+      <p>Sous-total : <span id="cart-subtotal">0.00 €</span></p>
+      <p>Livraison estimée : <span id="cart-shipping">0.00 €</span></p>
+      <p class="total">Total : <span id="cart-total">0.00 €</span></p>
+      <a class="btn primary" href="checkout.html">Passer au paiement</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Logo L'Arbre à Savon" />
+        <p>Artisan savonnier — Saint-Martin.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>076 583 61 21<br />larbreasavon@gmail.com</p>
+        <p>Boutique ouverte les mercredis : 10h–12h & 17h30–20h</p>
+      </div>
+      <div>
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="index.html#catalogue">Catalogue</a></li>
+          <li><a href="checkout.html">Paiement</a></li>
+          <li><a href="menu.html" target="_blank" rel="noopener">Menu imprimable</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Mentions</h4>
+        <p>Gaëtan Matthey — Rte de Porsel 103 — 1609 Saint-Martin<br /><span class="note-inline">Adresse à confirmer.</span></p>
+        <p><a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> L'Arbre à Savon — Tous droits réservés.</p>
+      <p>Prototype maquette. Panier et paiement en ligne disponibles sur demande.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>L'Arbre à Savon — Savons et soins artisanaux à Saint-Martin</title>
+  <meta name="description" content="Savons, shampoings et soins faits main à base d'ingrédients naturels. Boutique ouverte le mercredi — Commande par formulaire ou téléphone." />
+  <meta name="theme-color" content="#B6864A" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="L'Arbre à Savon — Savons et soins artisanaux à Saint-Martin" />
+  <meta property="og:description" content="Savons, shampoings et soins faits main à base d'ingrédients naturels. Boutique ouverte le mercredi — Commande par formulaire ou téléphone." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo.png" />
+  <meta property="og:url" content="" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="L'Arbre à Savon" />
+  <meta name="twitter:description" content="Savons artisanaux, shampoings solides et produits ménagers naturels." />
+  <meta name="twitter:image" content="assets/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" data-component="header">
+    <div class="logo-group">
+      <img src="assets/logo.png" alt="Logo L'Arbre à Savon" class="logo" />
+      <span class="brand-text">L'Arbre à Savon</span>
+    </div>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <ul id="nav-list">
+        <li><a href="index.html#hero">Accueil</a></li>
+        <li><a href="index.html#about">À propos</a></li>
+        <li><a href="index.html#catalogue">Catalogue</a></li>
+        <li><a href="index.html#philosophy">Philosophie</a></li>
+        <li><a href="index.html#boutique">Horaires & Contact</a></li>
+        <li><a href="index.html#order">Commander</a></li>
+        <li><a href="cart.html">Panier</a></li>
+      </ul>
+    </nav>
+    <button class="cart-button" data-cart-toggle aria-expanded="false" aria-controls="mini-cart-panel">
+      <span class="cart-icon" aria-hidden="true">🧺</span>
+      <span class="sr-only">Ouvrir le panier</span>
+      <span id="cart-badge" class="cart-badge"></span>
+    </button>
+  </header>
+
+  <div class="mini-cart" aria-hidden="true">
+    <div class="mini-cart-panel" id="mini-cart-panel">
+      <div class="mini-cart-head">
+        <h3>Votre panier</h3>
+        <button class="mini-cart-close" aria-label="Fermer le mini-panier">✕</button>
+      </div>
+      <div class="mini-items"></div>
+      <div class="mini-cart-footer">
+        <div>
+          <p>Sous-total</p>
+          <p class="mini-subtotal">0.00 €</p>
+        </div>
+        <div class="mini-actions">
+          <a class="btn outline" href="cart.html">Voir le panier</a>
+          <a class="btn primary" href="checkout.html">Passer au paiement</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Artisanat local · Saint-Martin</p>
+        <h1 id="hero-title">L'Arbre à Savon — Artisanat à Saint-Martin</h1>
+        <p class="subtitle">Savons et soins artisanaux, naturels et faits main à Saint-Martin.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#catalogue">Découvrir les savons</a>
+          <a class="btn secondary" href="#order">Commander / Contact</a>
+        </div>
+        <p class="microcopy">Panier en ligne disponible · Retrait boutique & livraison locale.</p>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/logo.png" alt="" />
+      </div>
+    </section>
+
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="section-heading">
+        <p class="eyebrow">Sélection artisanale</p>
+        <h2 id="featured-title">Produits mis en avant</h2>
+        <p>Découvrez nos best-sellers du moment. Chaque fiche detaille les ingrédients, usages et conseils.</p>
+      </div>
+      <div id="featured-grid" class="featured-grid"></div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">L'atelier</p>
+        <h2 id="about-title">À propos de L'Arbre à Savon</h2>
+      </div>
+      <div class="about-grid">
+        <article>
+          <p>Chez L’Arbre à Savon, chaque pain est préparé à la main avec des ingrédients simples et efficaces — argiles, huiles végétales, macérâts bio et plantes locales. Nous privilégions des recettes respectueuses de la peau et de l’environnement. Fabriqué par Gaëtan Matthey à Saint-Martin, l’atelier propose une gamme de savons, shampoings et produits ménagers naturels.</p>
+          <p class="callout">CTA boutique : <a href="#boutique">Horaires & boutique</a></p>
+          <p class="note">Adresse exacte à confirmer auprès du client : « Rte de Porsel 103 — 1609 Saint-Martin » ?</p>
+        </article>
+        <figure>
+          <div class="photo-placeholder" role="img" aria-label="Atelier artisanal — visuel à remplacer">Atelier — visuel à intégrer</div>
+          <figcaption>Photo atelier / ambiance naturelle. Remplacer par visuel du client.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="catalogue" class="catalogue" aria-labelledby="catalogue-title">
+      <div class="section-heading">
+        <p class="eyebrow">Catalogue</p>
+        <h2 id="catalogue-title">Savons, shampoings & entretien</h2>
+        <p>Filtrer par catégorie ou parcourir toute la collection. Chaque carte ouvre une fiche détaillée avec les ingrédients et conseils d’usage.</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="Filtrer les produits">
+        <button class="filter-btn active" data-category="all" role="tab" aria-selected="true">Tous</button>
+        <button class="filter-btn" data-category="Savons" role="tab">Savons</button>
+        <button class="filter-btn" data-category="Shampoings" role="tab">Shampoings</button>
+        <button class="filter-btn" data-category="Entretien" role="tab">Entretien</button>
+      </div>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      <div class="catalogue-footer">
+        <a class="btn outline" href="menu.html" target="_blank" rel="noopener">Voir la carte imprimable</a>
+        <a class="btn primary" href="assets/menu.pdf" download>Télécharger la fiche produits (PDF)</a>
+      </div>
+      <p class="note">Les ingrédients peuvent varier selon les batches — pour toute allergie, contactez-nous.</p>
+    </section>
+
+    <section id="philosophy" class="philosophy" aria-labelledby="philosophy-title">
+      <div class="section-heading">
+        <p class="eyebrow">Philosophie & ingrédients</p>
+        <h2 id="philosophy-title">Minimalisme, naturalité et circuits courts</h2>
+      </div>
+      <div class="pillars">
+        <article>
+          <h3>Argiles & plantes</h3>
+          <p>Argiles rouge, verte et jaune pour reminéraliser la peau, feuilles de menthe, basilic sacré, macérât de calendula bio pour apaiser les peaux sensibles.</p>
+        </article>
+        <article>
+          <h3>Huiles végétales bio</h3>
+          <p>Huile d’amande douce, jojoba, beurre de mangue, huile d’argan et jus de carotte bio nourrissent intensément sans film gras.</p>
+        </article>
+        <article>
+          <h3>Engagements</h3>
+          <ul>
+            <li>Sans sulfates ni parabènes</li>
+            <li>Fabrication manuelle à Saint-Martin</li>
+            <li>Emballages réduits & fibres naturelles</li>
+            <li>Option recharge et reprise des ficelles</li>
+          </ul>
+        </article>
+      </div>
+      <div class="icons">
+        <span>♻︎ Recyclable</span>
+        <span>🌿 Vegan* (hors références au miel)</span>
+        <span>🐇 Non testé sur les animaux</span>
+      </div>
+    </section>
+
+    <section id="boutique" class="boutique" aria-labelledby="boutique-title">
+      <div class="section-heading">
+        <p class="eyebrow">Boutique & horaires</p>
+        <h2 id="boutique-title">Visiter l’atelier</h2>
+      </div>
+      <div class="boutique-grid">
+        <article>
+          <ul class="info-list">
+            <li><strong>Horaires :</strong> Boutique ouverte les mercredis : 10h–12h et 17h30–20h.</li>
+            <li><strong>Téléphone :</strong> <a href="tel:0765836121">076 583 61 21</a></li>
+            <li><strong>Email :</strong> <a href="mailto:larbreasavon@gmail.com">larbreasavon@gmail.com</a></li>
+            <li><strong>Facebook :</strong> <a href="https://m.facebook.com/larbreasavon/" target="_blank" rel="noopener">facebook.com/larbreasavon</a></li>
+            <li><strong>Adresse :</strong> Gaëtan Matthey — Rte de Porsel 103 — 1609 Saint-Martin <span class="note-inline">(Adresse à confirmer — merci de valider le libellé exact.)</span></li>
+          </ul>
+          <p class="cta">Commander par téléphone ou via le formulaire — retrait en boutique les mercredis.</p>
+        </article>
+        <div class="map-placeholder">
+          <p>Carte Google Maps intégrée ici dès validation de l’adresse.</p>
+          <button class="btn secondary disabled" aria-disabled="true">Intégration carte (en attente)</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="order" aria-labelledby="order-title">
+      <div class="section-heading">
+        <p class="eyebrow">Commandes</p>
+        <h2 id="order-title">Formulaire de commande / contact</h2>
+        <p>Remplissez les informations ci-dessous. Nous confirmons par email ou téléphone sous 24h. Option panier prévue prochainement.</p>
+      </div>
+      <form id="order-form" class="order-form" aria-describedby="order-feedback">
+        <div class="form-row">
+          <label for="name">Nom complet</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="phone">Téléphone</label>
+          <input id="phone" name="phone" type="tel" required />
+        </div>
+        <div class="form-row">
+          <label for="product">Produit(s)</label>
+          <select id="product" name="product" required></select>
+        </div>
+        <div class="form-row">
+          <label for="quantity">Quantité</label>
+          <input id="quantity" name="quantity" type="number" min="1" step="1" value="1" required />
+        </div>
+        <div class="form-row">
+          <label for="mode">Mode de récupération</label>
+          <select id="mode" name="mode" required>
+            <option value="boutique">Retrait en boutique (mercredi)</option>
+            <option value="livraison">Livraison locale</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Précisez allergies, préférences, horaires..."></textarea>
+        </div>
+        <div class="form-row consent">
+          <label>
+            <input type="checkbox" name="consent" required />
+            J’accepte que mes données soient utilisées pour me répondre (obligatoire).
+          </label>
+        </div>
+        <button type="submit" class="btn primary">Envoyer la demande</button>
+        <p id="order-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+      <div class="auto-email">
+        <h3>Modèle de confirmation automatique</h3>
+        <pre>
+Bonjour {{prenom}},
+Merci pour votre commande L'Arbre à Savon. Nous vous recontactons rapidement pour valider le retrait ou la livraison.
+Belle journée,
+Gaëtan — L'Arbre à Savon
+        </pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Logo L'Arbre à Savon" />
+        <p>Artisan savonnier — Saint-Martin.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>076 583 61 21<br />larbreasavon@gmail.com</p>
+        <p>Boutique ouverte les mercredis : 10h–12h & 17h30–20h</p>
+      </div>
+      <div>
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="#catalogue">Catalogue</a></li>
+          <li><a href="#order">Commander</a></li>
+          <li><a href="#philosophy">Philosophie</a></li>
+          <li><a href="https://m.facebook.com/larbreasavon/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Mentions</h4>
+        <p>Gaëtan Matthey — Rte de Porsel 103 — 1609 Saint-Martin<br /><span class="note-inline">Adresse à confirmer.</span></p>
+        <p><a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> L'Arbre à Savon — Tous droits réservés.</p>
+      <p>Prototype maquette. Panier et paiement en ligne disponibles sur demande.</p>
+    </div>
+  </footer>
+
+  <div id="product-modal" class="product-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Fermer la fiche produit">×</button>
+      <div class="modal-body">
+        <div class="modal-photo" aria-hidden="true"></div>
+        <div class="modal-details">
+          <h3 class="modal-title"></h3>
+          <p class="modal-price"></p>
+          <p class="modal-desc"></p>
+          <p class="modal-ingredients"></p>
+          <p class="modal-usage"></p>
+          <button class="btn primary modal-order">Commander</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "L'Arbre à Savon",
+    "description": "Savons et soins artisanaux, naturels et faits main — Saint-Martin.",
+    "telephone": "+41765836121",
+    "email": "larbreasavon@gmail.com",
+    "url": "",
+    "sameAs": ["https://m.facebook.com/larbreasavon/"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rte de Porsel 103",
+      "postalCode": "1609",
+      "addressLocality": "Saint-Martin",
+      "addressCountry": "CH"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {"@type": "Product","name": "Relax","description": "Savon Relax — Verveine exotique","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Jardinier","description": "Lavande & romarin — argile rouge, graines d’orties & marc de café","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Forestier","description": "Cèdre & bois de Siam — charbon végétal","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Revigorant","description": "Eucalyptus, romarin, genévrier & lavande — argile verte","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Bohème","description": "Géranium & bois de Hô — argile rouge","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Tulsi","description": "Basilic sacré — au miel","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Hindi","description": "Cannelle, gingembre & patchouli","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Mojito","description": "Menthe & citron vert — argile verte & feuilles de menthe","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "P'tit coup de pouce","description": "Pamplemousse & palmarosa — jus de carotte bio & argile jaune","offers": {"@type": "Offer","priceCurrency": "EUR","price": "8.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Pitchoune","description": "Savon peaux sensibles — macérat de calendula bio","offers": {"@type": "Offer","priceCurrency": "EUR","price": "4.50","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Routard (Savon)","description": "Savon tout-en-un lavande, tea tree, romarin, vétiver & patchouli","offers": {"@type": "Offer","priceCurrency": "EUR","price": "9.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Shampoing à la bière","description": "Pamplemousse, ylang ylang & cèdre — huile d’argan bio","offers": {"@type": "Offer","priceCurrency": "EUR","price": "9.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Shampoing à l’ancienne","description": "Romarin — huile de jojoba bio","offers": {"@type": "Offer","priceCurrency": "EUR","price": "9.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Mèche Rebelle","description": "Lavande, genévrier & citron — beurre de mangue bio","offers": {"@type": "Offer","priceCurrency": "EUR","price": "9.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "Routard (Shampoing)","description": "Shampoing tout-en-un lavande, tea tree, romarin, vétiver & patchouli","offers": {"@type": "Offer","priceCurrency": "EUR","price": "9.00","availability": "https://schema.org/InStock"}},
+      {"@type": "Product","name": "P'tit Ménager","description": "Tea tree & citron — terre de Sommières & cendre","offers": {"@type": "Offer","priceCurrency": "EUR","price": "16.00","availability": "https://schema.org/InStock"}}
+    ]
+  }
+  </script>
+
+</body>
+</html>
